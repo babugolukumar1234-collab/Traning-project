@@ -2,9 +2,10 @@
 print("press 1 for raining")
 print("press 2 for winter")
 climate = str(input("enter the condition:"))
-if climate == "1":
+if climate == 1:
     print("take a umbrela or rain cote")
-elif climate == "2":
+elif climate == 2:
     print("wear a jacket")
 else:
     print("enjoy the weather")
+    
