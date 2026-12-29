@@ -28,3 +28,4 @@ print(f"the total bill is : rs.{bill}")
 
 
 print("improve your coding")
+print("a little im[pproving your coding]")
