@@ -15,3 +15,7 @@ else:
 total_price = num - discount
 print("Discount =",discount)
 print("Total price =",total_price)
+
+
+for i in range(20,0,-2):
+    print(i*2)
