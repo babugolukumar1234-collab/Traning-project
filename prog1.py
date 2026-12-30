@@ -12,5 +12,6 @@ else:
     print("Have a nice day")
     
 print('you can do it keep it up')
+print("never broke your stic")
 
     
