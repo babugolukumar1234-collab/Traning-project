@@ -19,8 +19,12 @@
 
 # for i in range(20,0,-2):
 #     print(i*2)
-i = 50
-while i <= 1:
-    print(i)
-i = i - 2
+# i = 50
+# while i <= 1:
+#     print(i)
+# i = i - 2
 
+for i in range(1,5):
+    for j in range(1,i+1):
+        print(j,end="")
+    print()
